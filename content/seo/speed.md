@@ -4,11 +4,13 @@
 
 | Page | Before: score | Before: LCP | Before: FCP | Before: TBT | Before: CLS | After: score | After: LCP |
 |---|---|---|---|---|---|---|---|
-| Home | 63 | 11.6 s | 2.1 s | 200 ms | 0.015 | | |
-| Pricing | 77 | 6.2 s | 1.8 s | 10 ms | 0.02 | | |
-| Lead capture | 75 | 6.6 s | 2.0 s | 10 ms | 0.016 | | |
+| Home | 63 | 11.6 s | 2.1 s | 200 ms | 0.015 | 72 | 6.2 s |
+| Pricing | 77 | 6.2 s | 1.8 s | 10 ms | 0.02 | 99 | 1.7 s |
+| Lead capture | 75 | 6.6 s | 2.0 s | 10 ms | 0.016 | 99 | 1.7 s |
 
-The "before" figures were measured on 2026-12-08, on commit 25e0845. The "after" columns are filled in once Phase 3 is on staging.
+The "before" figures were measured on 2026-12-08, on commit 25e0845. The "after" figures were measured on 2026-12-08, on commit 090cc76.
+
+What still holds the homepage back: about 37 render-blocking stylesheets (1.3 s of estimated savings). The LCP element is the green hero heading, and it waits for all of them.
 
 GitHub Pages caches every file for only 10 minutes, and that can't be changed there. Longer caching comes with Cloudflare at go-live (`site/_headers`).
 
