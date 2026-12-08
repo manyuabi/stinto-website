@@ -10,7 +10,19 @@
 
 The "before" figures were measured on 2026-12-08, on commit 25e0845. The "after" figures were measured on 2026-12-08, on commit 090cc76.
 
-What still holds the homepage back: about 37 render-blocking stylesheets (1.3 s of estimated savings). The LCP element is the green hero heading, and it waits for all of them.
+### CSS bundling (commit e49acfa)
+
+- **What changed:** each page's stylesheets are combined by `tools/bundle-css.mjs` into shared files (CSS every page uses, so it's cached across pages) and small page-only files. The homepage went from 37 stylesheets to 13.
+- **Homepage results:**
+  - Score: 75 (was 72)
+  - LCP: 6.3 s (was 6.2 s)
+  - FCP: 1.7 s
+  - TBT: 120 ms
+  - CLS: 0.005
+- **What moved:**
+  - Estimated savings from render-blocking requests dropped from 1.3 s to 690 ms.
+  - The hero heading's measured render delay dropped from 1,260 ms to 320 ms.
+- **What didn't:** Lighthouse's simulated LCP stayed at about 6.3 s. The homepage still loads about 1 MB of CSS before compression (115 KiB unused) plus 266 KiB of unused JavaScript, and the simulated LCP waits on that.
 
 GitHub Pages caches every file for only 10 minutes, and that can't be changed there. Longer caching comes with Cloudflare at go-live (`site/_headers`).
 
