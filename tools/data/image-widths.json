@@ -1,0 +1,598 @@
+{
+ "widths": {
+  "": {
+   "d": 285,
+   "m": 0
+  },
+  "/images/core/emoji/17.0.2/svg/1f30d.svg": {
+   "d": 40,
+   "m": 17
+  },
+  "/images/core/emoji/17.0.2/svg/1f333.svg": {
+   "d": 40,
+   "m": 40
+  },
+  "/images/core/emoji/17.0.2/svg/1f641.svg": {
+   "d": 20,
+   "m": 20
+  },
+  "/images/core/emoji/17.0.2/svg/1f6af.svg": {
+   "d": 40,
+   "m": 17
+  },
+  "/images/core/emoji/17.0.2/svg/1f93f.svg": {
+   "d": 25,
+   "m": 25
+  },
+  "/images/core/emoji/17.0.2/svg/267b.svg": {
+   "d": 40,
+   "m": 17
+  },
+  "/images/core/emoji/17.0.2/svg/2705.svg": {
+   "d": 0,
+   "m": 20
+  },
+  "plans/": {
+   "d": 0,
+   "m": 310
+  },
+  "wp-content/uploads/1779224976325.jpeg": {
+   "d": 163,
+   "m": 166
+  },
+  "wp-content/uploads/AUtomatic-follow-up.png": {
+   "d": 276,
+   "m": 200
+  },
+  "wp-content/uploads/Add-to-CRM-1.png": {
+   "d": 500,
+   "m": 250
+  },
+  "wp-content/uploads/Be-the-one@3x-1440x1079.png": {
+   "d": 458,
+   "m": 190
+  },
+  "wp-content/uploads/Blog-digital-business-cards-and-Stinto-1440x960.png": {
+   "d": 367,
+   "m": 290
+  },
+  "wp-content/uploads/Blog-digital-business-cards-and-Stinto.png": {
+   "d": 1120,
+   "m": 290
+  },
+  "wp-content/uploads/Bridgiong-the-business-buyer-gap@3x-1440x810.png": {
+   "d": 367,
+   "m": 290
+  },
+  "wp-content/uploads/Bridgiong-the-business-buyer-gap@3x.png": {
+   "d": 1120,
+   "m": 290
+  },
+  "wp-content/uploads/Business-buyer-expectations-v2.png": {
+   "d": 960,
+   "m": 319
+  },
+  "wp-content/uploads/Business-buyer-reality.png": {
+   "d": 960,
+   "m": 290
+  },
+  "wp-content/uploads/Business-cards-scanner@3x-483x720.png": {
+   "d": 483,
+   "m": 250
+  },
+  "wp-content/uploads/CRM-options-ill-v2-1440x1440.png": {
+   "d": 698,
+   "m": 290
+  },
+  "wp-content/uploads/CRM-sync-1.png": {
+   "d": 398,
+   "m": 200
+  },
+  "wp-content/uploads/CleanShot-2024-05-16-at-11.24.24.gif": {
+   "d": 328,
+   "m": 119
+  },
+  "wp-content/uploads/CleanShot-2024-05-16-at-14.13.44.gif": {
+   "d": 508,
+   "m": 250
+  },
+  "wp-content/uploads/CleanShot-2024-05-17-at-16.19.12-720x405.gif": {
+   "d": 630,
+   "m": 250
+  },
+  "wp-content/uploads/CleanShot-2024-05-17-at-16.19.12.gif": {
+   "d": 450,
+   "m": 238
+  },
+  "wp-content/uploads/CleanShot-2026-03-26-at-10.36.47.gif": {
+   "d": 621,
+   "m": 150
+  },
+  "wp-content/uploads/Cloud.svg": {
+   "d": 54,
+   "m": 68
+  },
+  "wp-content/uploads/Color-logo-for-Website-Buhlmann-1-e1777367162143-300x73.png": {
+   "d": 180,
+   "m": 0
+  },
+  "wp-content/uploads/Color-logo-for-Website-Buhlmann-300x300.png": {
+   "d": 149,
+   "m": 170
+  },
+  "wp-content/uploads/Color-logo-for-Website-Charlottehaven-300x300.png": {
+   "d": 149,
+   "m": 170
+  },
+  "wp-content/uploads/Color-logo-for-Website-Gorrissen-Federspiel-300x300.png": {
+   "d": 149,
+   "m": 170
+  },
+  "wp-content/uploads/Color-logo-for-Website-Hoff-Copenhagen-300x300.png": {
+   "d": 149,
+   "m": 170
+  },
+  "wp-content/uploads/Color-logo-for-Website-Inniti-1-300x300.png": {
+   "d": 149,
+   "m": 170
+  },
+  "wp-content/uploads/Color-logo-for-Website-Modern-Terminals-300x300.png": {
+   "d": 149,
+   "m": 170
+  },
+  "wp-content/uploads/Color-logo-for-Website-Novonesis-300x300.png": {
+   "d": 149,
+   "m": 170
+  },
+  "wp-content/uploads/Color-logo-for-Website-RTT-300x300.png": {
+   "d": 149,
+   "m": 170
+  },
+  "wp-content/uploads/Color-logo-for-Website-Warner-Bros-300x300.png": {
+   "d": 149,
+   "m": 170
+  },
+  "wp-content/uploads/Color-logo-for-Website-WeFleet-300x300.png": {
+   "d": 149,
+   "m": 170
+  },
+  "wp-content/uploads/Color-logos-for-website-Relai-300x300.png": {
+   "d": 149,
+   "m": 170
+  },
+  "wp-content/uploads/Company-dashboard-720x574.png": {
+   "d": 630,
+   "m": 250
+  },
+  "wp-content/uploads/Company-dashboard.png": {
+   "d": 520,
+   "m": 204
+  },
+  "wp-content/uploads/Download_on_the_App_Store_Badge.svg.png": {
+   "d": 0,
+   "m": 244
+  },
+  "wp-content/uploads/ENYTER-ART-FAIR-LOGO-FOR-WEBSITE-300x300.png": {
+   "d": 149,
+   "m": 170
+  },
+  "wp-content/uploads/Event-image-RD-v2-1440x1440.png": {
+   "d": 530,
+   "m": 310
+  },
+  "wp-content/uploads/Exchange-mail@3x-1080x1440.png": {
+   "d": 342,
+   "m": 181
+  },
+  "wp-content/uploads/Flags-for-website@3x-1440x1412.png": {
+   "d": 362,
+   "m": 250
+  },
+  "wp-content/uploads/GDPR-300x300.png": {
+   "d": 80,
+   "m": 0
+  },
+  "wp-content/uploads/GDPR-720x720.png": {
+   "d": 315,
+   "m": 135
+  },
+  "wp-content/uploads/Hidden-cost-of-LinkedIn@4x-1440x810.png": {
+   "d": 918,
+   "m": 290
+  },
+  "wp-content/uploads/Horizontal@3x-1440x1200.png": {
+   "d": 367,
+   "m": 290
+  },
+  "wp-content/uploads/Horizontal@3x-768x640.png": {
+   "d": 768,
+   "m": 290
+  },
+  "wp-content/uploads/ISO-27001-300x300.png": {
+   "d": 80,
+   "m": 0
+  },
+  "wp-content/uploads/ISO-27001-720x720.png": {
+   "d": 315,
+   "m": 135
+  },
+  "wp-content/uploads/Instant-capture.png": {
+   "d": 251,
+   "m": 200
+  },
+  "wp-content/uploads/Keyboard-hands-sign-720x405.png": {
+   "d": 630,
+   "m": 250
+  },
+  "wp-content/uploads/Marketing-material@3x-720x477.png": {
+   "d": 630,
+   "m": 250
+  },
+  "wp-content/uploads/My-CArd-StintoTap-Mockup-720x558.png": {
+   "d": 283,
+   "m": 223
+  },
+  "wp-content/uploads/My-Card.svg": {
+   "d": 61,
+   "m": 76
+  },
+  "wp-content/uploads/People-meeting.svg": {
+   "d": 288,
+   "m": 190
+  },
+  "wp-content/uploads/Record-and-audio@3x-1440x949.png": {
+   "d": 362,
+   "m": 250
+  },
+  "wp-content/uploads/Some-and-themes@3x-1440x928.png": {
+   "d": 538,
+   "m": 126
+  },
+  "wp-content/uploads/StintoTap-Custom-branding-presentation-1.png": {
+   "d": 595,
+   "m": 270
+  },
+  "wp-content/uploads/StintoTap-Custom-wooden-card-presentation-1.png": {
+   "d": 595,
+   "m": 270
+  },
+  "wp-content/uploads/StintoTap-Standard-presentation.png": {
+   "d": 595,
+   "m": 270
+  },
+  "wp-content/uploads/TOM_BEHRENS-SOERENSEN-720x720.jpg": {
+   "d": 163,
+   "m": 166
+  },
+  "wp-content/uploads/TOM_BEHRENS-SOERENSEN.jpg": {
+   "d": 130,
+   "m": 99
+  },
+  "wp-content/uploads/The-True-Cost-of-Traditional-Paper-Business-Cards@4x-1440x810.png": {
+   "d": 960,
+   "m": 290
+  },
+  "wp-content/uploads/Thomas-Lund-1-720x720.jpg": {
+   "d": 163,
+   "m": 166
+  },
+  "wp-content/uploads/Thomas-Lund-1.jpg": {
+   "d": 130,
+   "m": 99
+  },
+  "wp-content/uploads/Voice-to-text-website.gif": {
+   "d": 160,
+   "m": 175
+  },
+  "wp-content/uploads/Voice-to-text.png": {
+   "d": 229,
+   "m": 200
+  },
+  "wp-content/uploads/Wordmark-Action-Green.png": {
+   "d": 155,
+   "m": 155
+  },
+  "wp-content/uploads/Wordmark-Black-300x74.png": {
+   "d": 300,
+   "m": 300
+  },
+  "wp-content/uploads/abgavhjxwdq-1440x960.jpg": {
+   "d": 387,
+   "m": 190
+  },
+  "wp-content/uploads/ai.png": {
+   "d": 54,
+   "m": 68
+  },
+  "wp-content/uploads/apple-ios-app-store-seeklogo-300x300.png": {
+   "d": 23,
+   "m": 0
+  },
+  "wp-content/uploads/business-review-logo.svg": {
+   "d": 300,
+   "m": 290
+  },
+  "wp-content/uploads/campaign-creators-e6n7uoEnYbA-unsplash-1440x960.jpg": {
+   "d": 0,
+   "m": 0
+  },
+  "wp-content/uploads/cropped-Wordmark-Action-Green.png": {
+   "d": 185,
+   "m": 330
+  },
+  "wp-content/uploads/customer-relations-stats@4x-1440x1440.png": {
+   "d": 230,
+   "m": 68
+  },
+  "wp-content/uploads/elementor/thumbs/CRM-sync-rruhpi5kfkoc5irrxk1wxiii82k4i3z7k71s6pqao6.png": {
+   "d": 0,
+   "m": 0
+  },
+  "wp-content/uploads/elementor/thumbs/Color-logo-Gorrissen-Federspiel-v2-rrw7jo6vpn2pih7x75udq4hspz506vpdb6or89h83o.png": {
+   "d": 250,
+   "m": 0
+  },
+  "wp-content/uploads/elementor/thumbs/Color-logo-Hoff-Copenahgen-rrw7mevxn8ttdj8k6ui7hxl73fmjn3l6or6qmbevyc.png": {
+   "d": 250,
+   "m": 0
+  },
+  "wp-content/uploads/elementor/thumbs/Color-logo-for-Website-Buhlmann-rkg8b7xv1yxtkii3wmqeq6mi32uvxkzilju5yjbi9w.png": {
+   "d": 250,
+   "m": 0
+  },
+  "wp-content/uploads/elementor/thumbs/Color-logo-for-Website-Charlottehaven-rkg8b38o3srdygoxo2p9vpt745i1v3guwwkqk5ih50.png": {
+   "d": 250,
+   "m": 250
+  },
+  "wp-content/uploads/elementor/thumbs/Color-logo-for-Website-Gorrissen-Federspiel-rkg8bardmh1ojce0g5yafnwvv8gzkoaplxsmed7br8.png": {
+   "d": 250,
+   "m": 0
+  },
+  "wp-content/uploads/elementor/thumbs/Color-logo-for-Website-Hoff-Copenhagen-rkg8b9tjfn0e7qfdlnjnv65f9ulmcz6z9t54x38pxg.png": {
+   "d": 250,
+   "m": 0
+  },
+  "wp-content/uploads/elementor/thumbs/Color-logo-for-Website-Inniti-1-rmaca2rfy4u1ev6mkadtbx8cy4ojbp3u0ikjtgfbk4.png": {
+   "d": 250,
+   "m": 250
+  },
+  "wp-content/uploads/elementor/thumbs/Color-logo-for-Website-Modern-Terminals-rkg8b8vp8sz3w4gqr551aodyogq95a38xohnfta43o.png": {
+   "d": 250,
+   "m": 0
+  },
+  "wp-content/uploads/elementor/thumbs/Color-logo-for-Website-Novonesis-rkg8b8vp8sz3w4gqr551aodyogq95a38xohnfta43o.png": {
+   "d": 250,
+   "m": 250
+  },
+  "wp-content/uploads/elementor/thumbs/Color-logo-for-Website-RTT-rkg8b9tjfn0e7qfdlnjnv65f9ulmcz6z9t54x38pxg.png": {
+   "d": 250,
+   "m": 0
+  },
+  "wp-content/uploads/elementor/thumbs/Color-logo-for-Website-Warner-Bros-rm1g51yr4vy4k7x6lj8c78041q1r5lkfgyahagov9g.png": {
+   "d": 250,
+   "m": 0
+  },
+  "wp-content/uploads/elementor/thumbs/Color-logo-for-Website-WeFleet-rkg8b46iamsoa2nkil3wg7knpjdf2skl91881fh2ys.png": {
+   "d": 250,
+   "m": 0
+  },
+  "wp-content/uploads/elementor/thumbs/Color-logos-for-website-Relai-rkg8b0f5janizmt14jhe68itbzvy805nwima4bmnno.png": {
+   "d": 250,
+   "m": 0
+  },
+  "wp-content/uploads/elementor/thumbs/David-Tennor@3x-qo5bhn2ahx9ezvcrl8sx0u9mijfk57kzi1zkx70e1u.png": {
+   "d": 200,
+   "m": 180
+  },
+  "wp-content/uploads/elementor/thumbs/ENYTER-ART-FAIR-LOGO-FOR-WEBSITE-rlxtx9batypimh7g17if065yqfliw3ccaimajbbyv8.png": {
+   "d": 250,
+   "m": 0
+  },
+  "wp-content/uploads/elementor/thumbs/Marketing-material@3x-qo5f3eobhvdw07ji73yxdgy3t9r81bbcsq7smedvm4.png": {
+   "d": 486,
+   "m": 0
+  },
+  "wp-content/uploads/elementor/thumbs/Rubina-Dorian_2@3x-qo5bhcq2eqv9g5rs9mc0revjzauisjfxsmt8n5fpya.png": {
+   "d": 200,
+   "m": 180
+  },
+  "wp-content/uploads/elementor/thumbs/Sofia-Wilson@3x-qo5bhid3jr2zdtjlcors6dgbjm2q2q2bteq5it7cwy.png": {
+   "d": 200,
+   "m": 180
+  },
+  "wp-content/uploads/elementor/thumbs/Stefan-Mira@3x-qo5bhqtn99ekab7azaffatbgw2x0zzzwukliuautcy.png": {
+   "d": 200,
+   "m": 180
+  },
+  "wp-content/uploads/elementor/thumbs/Tap-or-Scan@3x-2-qo8w51ef6euempmjmva3s2gu0jdtc8dxhypnbjw63y.png": {
+   "d": 0,
+   "m": 0
+  },
+  "wp-content/uploads/elementor/thumbs/TechBBQ-for-Website_1-rrjy8krcvou7xk41odluxoep42ly3e1cpd4rszfl8k.png": {
+   "d": 250,
+   "m": 0
+  },
+  "wp-content/uploads/elementor/thumbs/Voice-to-text-website-qx8i50gjh9moqjjc8k26yhjhfpni10ctdn1q0vg0wo.gif": {
+   "d": 0,
+   "m": 0
+  },
+  "wp-content/uploads/elementor/thumbs/cropped-Stinto-Fav-icon-v2@4x-re912ft6o1lm4zb3sqmw6j9a4xjku65k0bnpr7b2lk.png": {
+   "d": 90,
+   "m": 100
+  },
+  "wp-content/uploads/evangeline-shaw-xRlI-L-kvrw-unsplash-1440x960.jpg": {
+   "d": 468,
+   "m": 170
+  },
+  "wp-content/uploads/google-play-badge.png": {
+   "d": 0,
+   "m": 270
+  },
+  "wp-content/uploads/google-play-store-seeklogo-269x300.png": {
+   "d": 23,
+   "m": 0
+  },
+  "wp-content/uploads/ktx3c6pnamvtpnjyusersf02d6219-845a-4acb-8b33-aa914b954fc6W1e46fe1c98e160c77bdceeb6f74b30ac2b0c0f959f7adc5dd19ded3e173cb920-720x720.jpg": {
+   "d": 163,
+   "m": 166
+  },
+  "wp-content/uploads/ktx3c6pnamvtpnjyusersf02d6219-845a-4acb-8b33-aa914b954fc6W1e46fe1c98e160c77bdceeb6f74b30ac2b0c0f959f7adc5dd19ded3e173cb920.jpg": {
+   "d": 130,
+   "m": 99
+  },
+  "wp-content/uploads/luca-bravo-9l_326FISzk-unsplash-720x480.jpg": {
+   "d": 720,
+   "m": 310
+  },
+  "wp-content/uploads/lud4oaucp4q.jpg": {
+   "d": 530,
+   "m": 270
+  },
+  "wp-content/uploads/lyubomyr-reverchuk-rtD_lcsN6_U-unsplash-1440x960.jpg": {
+   "d": 312,
+   "m": 268
+  },
+  "wp-content/uploads/product-school-nOvIa_x_tfo-unsplash-1440x960.jpg": {
+   "d": 0,
+   "m": 0
+  },
+  "wp-content/uploads/producthunt_logo_icon_170828-1593870726-300x300.png": {
+   "d": 23,
+   "m": 0
+  },
+  "wp-content/uploads/resume-genius-IESB4iFVuzA-unsplash-1440x960.jpg": {
+   "d": 452,
+   "m": 194
+  },
+  "wp-content/uploads/vitaly-gariev-noekOi-Qt6w-unsplash-1440x810.jpg": {
+   "d": 362,
+   "m": 250
+  }
+ },
+ "aboveFold": {
+  "automatic-follow-up/": [
+   "wp-content/uploads/Wordmark-Action-Green.png"
+  ],
+  "blog-and-videos/": [
+   "wp-content/uploads/Horizontal@3x-1440x1200.png",
+   "wp-content/uploads/Wordmark-Action-Green.png"
+  ],
+  "book-a-demo/": [
+   "wp-content/uploads/Wordmark-Action-Green.png"
+  ],
+  "bridging-the-business-buyer-gap/": [
+   "wp-content/uploads/Bridgiong-the-business-buyer-gap@3x.png",
+   "wp-content/uploads/Wordmark-Action-Green.png"
+  ],
+  "business-card-scanner/": [
+   "wp-content/uploads/Wordmark-Action-Green.png"
+  ],
+  "careers/": [
+   "wp-content/uploads/Wordmark-Action-Green.png",
+   "wp-content/uploads/luca-bravo-9l_326FISzk-unsplash-720x480.jpg"
+  ],
+  "company-dashboard/": [
+   "wp-content/uploads/Wordmark-Action-Green.png"
+  ],
+  "contact-us-2/": [
+   "wp-content/uploads/Wordmark-Action-Green.png"
+  ],
+  "cookie-policy/": [
+   "wp-content/uploads/Wordmark-Action-Green.png",
+   "wp-content/uploads/Wordmark-Black-300x74.png"
+  ],
+  "crm-integrations/": [
+   "wp-content/uploads/Wordmark-Action-Green.png"
+  ],
+  "digital-business-card-and-stinto-relationship-success/": [
+   "wp-content/uploads/Blog-digital-business-cards-and-Stinto.png",
+   "wp-content/uploads/Wordmark-Action-Green.png"
+  ],
+  "digital-business-card/": [
+   "wp-content/uploads/Wordmark-Action-Green.png"
+  ],
+  "enterprise-customer-success-onboarding-specialist/": [
+   "wp-content/uploads/Wordmark-Action-Green.png"
+  ],
+  "events/": [
+   "wp-content/uploads/Event-image-RD-v2-1440x1440.png",
+   "wp-content/uploads/Wordmark-Action-Green.png"
+  ],
+  "how-robin-daniels-relationships-fuelled-his-rise/": [
+   "wp-content/uploads/Wordmark-Action-Green.png"
+  ],
+  "": [
+   "wp-content/uploads/Wordmark-Action-Green.png"
+  ],
+  "iso27001-certified/": [
+   "wp-content/uploads/Horizontal@3x-768x640.png",
+   "wp-content/uploads/Wordmark-Action-Green.png"
+  ],
+  "lead-capture-tool-for-events-sales-teams/": [
+   "wp-content/uploads/Wordmark-Action-Green.png"
+  ],
+  "lead-enrichment/": [
+   "wp-content/uploads/Wordmark-Action-Green.png"
+  ],
+  "plans/": [
+   "wp-content/uploads/Wordmark-Action-Green.png"
+  ],
+  "privacy-policy/": [
+   "wp-content/uploads/Wordmark-Action-Green.png",
+   "wp-content/uploads/Wordmark-Black-300x74.png"
+  ],
+  "security-and-compliance/": [
+   "wp-content/uploads/GDPR-720x720.png",
+   "wp-content/uploads/ISO-27001-720x720.png",
+   "wp-content/uploads/Wordmark-Action-Green.png"
+  ],
+  "social-media-content-intern/": [
+   "wp-content/uploads/Wordmark-Action-Green.png"
+  ],
+  "stintotap/": [
+   "wp-content/uploads/StintoTap-Custom-branding-presentation-1.png",
+   "wp-content/uploads/StintoTap-Custom-wooden-card-presentation-1.png",
+   "wp-content/uploads/StintoTap-Standard-presentation.png",
+   "wp-content/uploads/Wordmark-Action-Green.png"
+  ],
+  "sustainability/": [
+   "wp-content/uploads/Wordmark-Action-Green.png"
+  ],
+  "sync-leads-to-your-crm/": [
+   "wp-content/uploads/Wordmark-Action-Green.png"
+  ],
+  "terms-of-use/": [
+   "wp-content/uploads/Wordmark-Action-Green.png",
+   "wp-content/uploads/Wordmark-Black-300x74.png"
+  ],
+  "testimonials-2/": [
+   "wp-content/uploads/Color-logo-for-Website-Buhlmann-300x300.png",
+   "wp-content/uploads/Color-logo-for-Website-Charlottehaven-300x300.png",
+   "wp-content/uploads/Color-logo-for-Website-Gorrissen-Federspiel-300x300.png",
+   "wp-content/uploads/Color-logo-for-Website-Hoff-Copenhagen-300x300.png",
+   "wp-content/uploads/Color-logo-for-Website-Modern-Terminals-300x300.png",
+   "wp-content/uploads/Color-logo-for-Website-Novonesis-300x300.png",
+   "wp-content/uploads/Color-logo-for-Website-RTT-300x300.png",
+   "wp-content/uploads/Color-logo-for-Website-Warner-Bros-300x300.png",
+   "wp-content/uploads/Color-logos-for-website-Relai-300x300.png",
+   "wp-content/uploads/Wordmark-Action-Green.png"
+  ],
+  "the-hidden-costs-of-linkedin-for-your-enterprise/": [
+   "wp-content/uploads/Hidden-cost-of-LinkedIn@4x-1440x810.png",
+   "wp-content/uploads/Wordmark-Action-Green.png"
+  ],
+  "the-true-costs-of-traditional-paper-business-cards/": [
+   "wp-content/uploads/The-True-Cost-of-Traditional-Paper-Business-Cards@4x-1440x810.png",
+   "wp-content/uploads/Wordmark-Action-Green.png"
+  ],
+  "two-way-exchange/": [
+   "wp-content/uploads/Wordmark-Action-Green.png"
+  ],
+  "video-how-robin-daniels-relationships-fueled-his-rise/": [
+   "wp-content/uploads/Wordmark-Action-Green.png"
+  ],
+  "voice-to-text-notes/": [
+   "wp-content/uploads/Wordmark-Action-Green.png"
+  ]
+ }
+}

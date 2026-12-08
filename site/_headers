@@ -1,0 +1,8 @@
+# Cloudflare Pages caching rules (used after the move to Cloudflare; GitHub Pages ignores this file).
+# Static files are not fingerprinted, so they get one week rather than a year. HTML keeps Cloudflare's default (always revalidated).
+/wp-content/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/wp-includes/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/assets/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
